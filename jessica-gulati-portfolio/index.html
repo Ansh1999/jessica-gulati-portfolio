@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jessica Gulati</title>
+<meta name="claude:search" content="A dark, premium personal portfolio for a content, communications and client project professional. Large name beside a framed portrait, client ticker, animated stats, letter of appreciation, interactive client list, document samples in a page viewer, live concept landing pages, social ads, process, experience and contact. Marketing portfolio, resume site, personal website.">
+<style>
+@font-face{font-family:"Inter Tight";font-weight:500;font-display:swap;src:url(fonts/inter-tight-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:"Inter Tight";font-weight:600;font-display:swap;src:url(fonts/inter-tight-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:"Inter Tight";font-weight:700;font-display:swap;src:url(fonts/inter-tight-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:600 700;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:"Instrument Serif";font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-italic.woff2) format('woff2')}
+:root{color-scheme:dark;--bg:#0A0A0C;--bg2:#111115;--card:#17171C;--card2:#1E1E24;--tx:#F3F0EA;--mute:#9C99A3;--line:rgba(255,255,255,.1);--red:#FF4A1C;--red2:#FF7A52;--pink:#FFC3D3;--butter:#FFE58A;--r:24px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;letter-spacing:-.035em;line-height:1;margin:0}
+em,.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1760px;margin:0 auto;padding:0 max(clamp(18px,4.2vw,80px),env(safe-area-inset-left,0px))}
+@media(min-width:1500px){body{font-size:18px}}
+.lab{display:inline-flex;align-items:center;gap:10px;font:500 14px Inter,sans-serif;color:var(--red2)}
+.lab::before{content:"";width:22px;height:1.5px;background:currentColor}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .3s,box-shadow .3s}
+.top.solid{background:rgba(10,10,12,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 1px 0 var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.mono{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 17px "Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.mono b{width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700;transition:transform .5s}
+.mono:hover b{transform:rotate(-14deg)}
+.nav{display:flex;gap:2px;list-style:none;margin:0;padding:5px;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.03)}
+.nav a{display:block;text-decoration:none;font-weight:500;font-size:14px;padding:8px 14px;border-radius:99px;color:rgba(243,240,234,.75);transition:background .2s,color .2s}
+.nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+.hire{display:inline-flex;align-items:center;gap:9px;text-decoration:none;background:#fff;color:#0A0A0C;font-weight:600;font-size:14px;padding:11px 18px;border-radius:99px;white-space:nowrap;transition:background .25s,color .25s}
+.hire:hover{background:var(--red);color:#fff}
+.hire i{width:7px;height:7px;border-radius:50%;background:#20C26B;box-shadow:0 0 0 3px rgba(32,194,107,.25)}
+@media(max-width:920px){.nav{display:none}}
+@media(max-width:420px){.mono .nm{display:none}}
+</style>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="mono" href="#"><b>JG</b><span class="nm">Jessica Gulati</span></a>
+    <ul class="nav"><li><a href="#clients">Clients</a></li><li><a href="#praise">Praise</a></li><li><a href="#work">Work</a></li><li><a href="#concepts">Concepts</a></li><li><a href="#process">Process</a></li><li><a href="#experience">Experience</a></li></ul>
+    <a class="hire" href="#contact"><i></i>Hire me</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<style>
+.hero{position:relative;min-height:min(100svh,960px);padding:96px 0 56px;display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:80px 80px;opacity:.35;mask:radial-gradient(ellipse at 70% 40%,#000 0,transparent 70%);-webkit-mask:radial-gradient(ellipse at 70% 40%,#000 0,transparent 70%)}
+.hero::after{content:"";position:absolute;z-index:-1;right:-8vw;top:6vh;width:52vw;height:52vw;max-width:760px;max-height:760px;border-radius:50%;background:radial-gradient(circle,rgba(255,74,28,.34),rgba(255,74,28,.08) 45%,transparent 68%)}
+.hero>.wrap{width:100%}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(36px,4.5vw,72px);align-items:center}
+.avail{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:rgba(243,240,234,.8);border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:99px;padding:8px 15px 8px 12px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#20C26B;box-shadow:0 0 0 4px rgba(32,194,107,.2);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(32,194,107,0)}}
+.hero h1{font-size:clamp(60px,10.4vw,196px);font-weight:600;letter-spacing:-.055em;line-height:.9;margin:26px 0 0}
+.hero h1 span{display:block}
+.hero h1 .ln2{color:transparent;background:linear-gradient(95deg,#FF4A1C,#FF8A65 45%,#FFC3D3);-webkit-background-clip:text;background-clip:text;padding-bottom:.06em}
+.pitch{font:500 clamp(22px,2.1vw,38px)/1.2 "Inter Tight",sans-serif;letter-spacing:-.025em;margin:30px 0 0;max-width:27ch}
+.pitch em{color:var(--red2);font-size:1.12em}
+.lead{font-size:clamp(16px,1.2vw,21px);color:var(--mute);max-width:52ch;margin:18px 0 32px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:600 15px Inter,sans-serif;padding:15px 24px;border-radius:99px;border:1px solid rgba(255,255,255,.22);transition:transform .25s,background .25s,color .25s,border-color .25s;cursor:pointer;background:none;color:var(--tx)}
+.btn.p{background:var(--red);border-color:var(--red);color:#fff}
+.btn.p:hover{background:#fff;color:#0A0A0C;border-color:#fff;transform:translateY(-2px)}
+.btn:not(.p):hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn svg{width:16px;height:16px}
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:38px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.trust b{font:600 15px "Inter Tight",sans-serif;color:rgba(243,240,234,.9);letter-spacing:-.01em}
+
+.port{margin-left:0;margin-right:0;margin-bottom:0;--pw:max(320px,min(clamp(330px,33vw,620px),calc((100svh - 200px) * .8)));position:relative;justify-self:end;align-self:start;width:var(--pw);margin-top:max(0px,calc((100svh - 74px - var(--pw) * 1.25) / 2 - 22px))}
+.frame{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(255,255,255,.14);box-shadow:0 50px 100px -30px rgba(0,0,0,.8)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,10,12,.85))}
+.ghost{position:absolute;inset:0;border-radius:28px;border:1.5px solid var(--red);transform:translate(18px,18px) rotate(3deg);z-index:-1}
+.cap{position:absolute;left:18px;right:18px;bottom:18px;z-index:2;display:flex;justify-content:space-between;align-items:end;gap:12px}
+.cap b{display:block;font:600 18px "Inter Tight",sans-serif;letter-spacing:-.02em}
+.cap span{font-size:13px;color:rgba(243,240,234,.75)}
+.seal{position:absolute;left:-58px;top:-40px;width:132px;height:132px;z-index:3;animation:spin 18s linear infinite}
+.seal svg{width:100%;height:100%;display:block}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:9px;font:500 14px Inter,sans-serif;padding:10px 15px;border-radius:14px;background:rgba(23,23,28,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.14);white-space:nowrap;box-shadow:0 18px 40px -16px rgba(0,0,0,.7);animation:bob 6s ease-in-out infinite}
+.chip i{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700}
+.chip{transform:translateX(-64%)}
+.k1{left:0;top:20%}.k1 i{background:var(--butter);color:#2A2205}
+.k2{left:-22px;top:37%;animation-delay:-2s}.k2 i{background:var(--pink);color:#3A1420}
+.k3{left:6px;top:54%;animation-delay:-4s}.k3 i{background:var(--red);color:#fff}
+.k4{left:-14px;top:71%;animation-delay:-1s}.k4 i{background:#B9A6FF;color:#1C1238}
+@keyframes bob{50%{translate:0 -9px}}
+@media(max-width:960px){.hgrid{grid-template-columns:minmax(0,1fr)}.port{justify-self:end;order:-1;width:min(60%,380px);margin:10px 4% 0 0}.hero{min-height:0}.hero h1{font-size:clamp(52px,13vw,96px)}}
+@media(max-width:560px){.port{width:62%;justify-self:end;margin-right:2%}.cap,.frame::after{display:none}.seal{width:90px;height:90px;left:auto;right:-26px;top:-30px}.chip{transform:translateX(-80%);font-size:12px;padding:7px 10px}.chip i{width:20px;height:20px}}
+</style>
+<section class="hero">
+  <div class="wrap hgrid">
+    <div>
+      <span class="avail"><i></i>Open to new roles · Kolkata, or relocating</span>
+      <h1><span>Jessica</span><span class="ln2">Gulati</span></h1>
+      <p class="pitch">I write the content <em>and</em> run the project around it.</p>
+      <p class="lead">I lead content and communication projects for national institutions, from the first brief to the final page, and keep every milestone on track along the way.</p>
+      <div class="btns"><a class="btn p" href="#work">See my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="btn" href="https://www.linkedin.com/in/jessicagulati/">LinkedIn profile</a></div>
+      <div class="trust"><span>Trusted by</span><b>FICCI</b><b>NASSCOM Foundation</b><b>MEPSC</b><b>AMHSSC</b><b>FICSI</b></div>
+    </div>
+    <figure class="port">
+      <div class="ghost" aria-hidden="true"></div>
+      <div class="frame"><img src="img/jessica.jpg" alt="Portrait of Jessica Gulati" width="640" height="640"></div>
+      <figcaption class="cap"><div><b>Content &amp; Project Coordinator</b><span>Orion Edutech · MBA in Marketing (in progress)</span></div></figcaption>
+      <span class="seal" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="sc" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/></defs><circle cx="100" cy="100" r="98" fill="#FF4A1C"/><text font-family="Inter Tight,sans-serif" font-weight="700" font-size="19" fill="#fff"><textPath href="#sc" textLength="436" lengthAdjust="spacingAndGlyphs">OPEN TO NEW ROLES • OPEN TO NEW ROLES • </textPath></text><path d="M100 76l7 17 17 7-17 7-7 17-7-17-17-7 17-7z" fill="#fff"/></svg></span>
+      <span class="chip k1" aria-hidden="true"><i>✎</i>Content strategy</span>
+      <span class="chip k2" aria-hidden="true"><i>◎</i>Client servicing</span>
+      <span class="chip k3" aria-hidden="true"><i>✓</i>On-time delivery</span>
+      <span class="chip k4" aria-hidden="true"><i>↗</i>Marketing</span>
+    </figure>
+  </div>
+</section>
+
+<!-- TICKER -->
+<style>
+.tick{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:24px 0}
+.tick div{display:flex;width:max-content;animation:roll 34s linear infinite}
+.tick span{font:600 clamp(26px,3.2vw,46px) "Inter Tight",sans-serif;letter-spacing:-.035em;white-space:nowrap;display:flex;align-items:center}
+.tick span:nth-child(even){color:transparent;-webkit-text-stroke:1.2px rgba(243,240,234,.8)}
+.tick span::after{content:"✦";color:var(--red);-webkit-text-stroke:0;font-size:.55em;margin:0 .9em}
+@keyframes roll{to{transform:translateX(-50%)}}
+</style>
+<div class="tick" aria-label="Clients: FICCI, NASSCOM Foundation, MEPSC, AMHSSC, FICSI, Peerless Hospital"><div id="tick" aria-hidden="true"></div></div>
+
+<!-- STATS -->
+<style>
+.proof{padding:clamp(80px,10vw,140px) 0 clamp(40px,5vw,70px)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:clamp(34px,5vw,60px)}
+.sh h2{font-size:clamp(42px,5.4vw,104px);letter-spacing:-.045em}
+.sh h2 em{color:var(--red2);font-size:1.08em}
+.sh p{margin:0;color:var(--mute);font-size:clamp(17px,1.15vw,21px);max-width:42ch;justify-self:end}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.stat{position:relative;border-radius:var(--r);padding:28px 24px 26px;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);overflow:hidden}
+.stat::before{content:"";position:absolute;left:0;top:0;right:0;height:2px;background:linear-gradient(90deg,var(--red),transparent 75%)}
+.stat b{display:block;font:600 clamp(60px,6.6vw,100px)/.9 "Inter Tight",sans-serif;letter-spacing:-.06em}
+.stat b sup{font-size:.45em;color:var(--red);vertical-align:.95em}
+.stat>span{display:block;margin-top:16px;color:var(--mute);font-size:15px;max-width:22ch;line-height:1.4}
+@media(max-width:960px){.sh{grid-template-columns:minmax(0,1fr)}.sh p{justify-self:start}}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="proof" aria-label="At a glance">
+  <div class="wrap">
+    <div class="sh rv"><h2>Small team. <em>National</em> clients.</h2><p>The numbers behind my content and client work at Orion Edutech.</p></div>
+    <div class="stats rv">
+      <div class="stat"><b data-n="6">6</b><span>Institutional clients handled end to end</span></div>
+      <div class="stat"><b data-n="3">3</b><span>National sector skill councils served</span></div>
+      <div class="stat"><b><span data-n="100">100</span><sup>+</sup></b><span>Pages of published content in the samples below</span></div>
+      <div class="stat"><b data-n="4">4</b><span>Working languages: English, Hindi, Bengali, Punjabi</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRAISE -->
+<style>
+.praise{padding:clamp(70px,9vw,130px) 0;position:relative;overflow:hidden}
+.praise::after{content:"\201C";position:absolute;left:-2vw;top:-8vw;font:400 40vw/1 "Instrument Serif",serif;color:rgba(255,74,28,.08);pointer-events:none}
+.pgrid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,6vw,90px);align-items:center}
+.praise .lab{margin-bottom:24px}
+.pull{margin:0;font:400 clamp(32px,3.8vw,56px)/1.08 "Instrument Serif",serif;letter-spacing:-.015em}
+.pull b{font-weight:400;color:var(--red2)}
+.who{margin:30px 0 0;display:flex;align-items:center;gap:14px;font-size:15px;color:var(--mute)}
+.who i{width:46px;height:46px;border-radius:50%;background:var(--card2);border:1px solid var(--line);color:#fff;display:grid;place-items:center;font:600 14px "Inter Tight",sans-serif;font-style:normal}
+.who b{display:block;color:var(--tx)}
+.mail{margin:0;background:#FBF9F6;color:#16141A;border-radius:20px;box-shadow:0 60px 120px -40px rgba(255,74,28,.35),0 30px 60px -30px rgba(0,0,0,.8);transform:rotate(1.4deg);overflow:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.mail:hover{transform:rotate(0)}
+.mbar{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid rgba(0,0,0,.08);background:#F1EDE7}
+.mbar i{width:10px;height:10px;border-radius:50%;background:#DDD6CE}
+.mbar i:first-child{background:var(--red)}
+.mbar span{margin-left:auto;font-size:12px;color:#77727C;font-weight:500}
+.mhead{padding:16px 24px 0;font-size:13px;color:#77727C;display:grid;gap:3px}
+.mhead b{color:#16141A;font-weight:600}
+.mail blockquote{margin:0;padding:16px 24px 26px;font-size:15px;line-height:1.7}
+.mail p{margin:0 0 12px}
+.mail mark{background:linear-gradient(transparent 55%,rgba(255,74,28,.26) 55%);color:inherit}
+.sig{font-weight:600;margin-top:16px!important}
+.sig span{display:block;font-weight:400;color:#77727C;font-size:13px}
+.onreq{margin:16px 0 0;font-size:13px;color:var(--mute);text-align:right}
+@media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr)}.mail{transform:none}}
+</style>
+<section class="praise" id="praise">
+  <div class="wrap pgrid">
+    <div class="rv">
+      <span class="lab">Letter of appreciation · from senior management</span>
+      <blockquote class="pull">“You consistently ensure every milestone stays on track while maintaining <b>clear communication</b> and <b>strong content standards</b>.”</blockquote>
+      <p class="who"><i>★</i><span><b>Senior management</b>Written to me after our skill council deliveries</span></p>
+    </div>
+    <div class="rv">
+      <figure class="mail">
+        <div class="mbar"><i></i><i></i><i></i><span>Inbox</span></div>
+        <div class="mhead"><span>From <b>Senior Management</b></span><span>To <b>Jessica Gulati</b></span><span>Subject <b>Appreciation for your work</b></span></div>
+        <blockquote>
+          <p>Dear Jessica,</p>
+          <p>I wanted to take a moment to formally appreciate your <mark>outstanding work as Project Coordinator and Content Strategist</mark> across our recent initiatives.</p>
+          <p>Your ability to manage end-to-end project alignment—from initial planning and stakeholder coordination to curating structured, high-quality educational handbooks for Sector Skill Councils like MEPSC and AMHSSC—<mark>has been instrumental to our successful deliveries</mark>. You consistently ensure every milestone stays on track while maintaining clear communication and strong content standards.</p>
+          <p>Thank you for your <mark>dedication, ownership, and professionalism</mark>. Your contributions make a real impact on our team and our client partnerships.</p>
+          <p class="sig">Warm regards,<span>Senior Management</span></p>
+        </blockquote>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<style>
+.sec{padding:clamp(80px,10vw,140px) 0}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.list{border-top:1px solid rgba(255,255,255,.3)}
+.cl{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.3fr) minmax(0,.7fr);gap:10px 36px;padding:30px 0;border-bottom:1px solid var(--line);isolation:isolate}
+.cl::before{content:"";position:absolute;inset:0 -24px;background:linear-gradient(100deg,var(--red),#E0360D);border-radius:18px;opacity:0;transform:scale(.98);transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1);z-index:-1}
+.cl:hover::before{opacity:1;transform:none}
+.cl .n{font:600 14px "Inter Tight",sans-serif;color:var(--mute);padding-top:10px;transition:color .3s}
+.cl h3{font-size:clamp(28px,3vw,44px);letter-spacing:-.04em}
+.cl .full{font-size:14px;color:var(--mute);margin-top:8px;line-height:1.4;transition:color .3s}
+.cl p{margin:0;font-size:16px;padding-top:6px;color:rgba(243,240,234,.86)}
+.cl .note{display:inline-flex;margin-top:12px;font-size:13px;font-weight:600;color:var(--red2);transition:color .3s}
+.cl .note::before{content:"★";margin-right:6px}
+.cl .scope{display:flex;flex-direction:column;gap:8px;align-items:flex-start;font-size:14px;color:var(--mute);padding-top:6px;transition:color .3s}
+.cl .scope a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.25);font-weight:600;color:var(--tx)}
+.cl:hover .n,.cl:hover .full,.cl:hover .scope,.cl:hover .note,.cl:hover p{color:#fff}
+.cl:hover .scope a{border-color:#fff}
+@media(max-width:960px){.cl{grid-template-columns:40px minmax(0,1fr)}.cl>div:nth-child(3),.cl .scope{grid-column:2}}
+@media(hover:none){.cl::before{display:none}.cl:hover .note{color:var(--red2)}.cl:hover .full,.cl:hover .scope,.cl:hover .n{color:var(--mute)}}
+</style>
+<section class="sec alt" id="clients">
+  <div class="wrap">
+    <div class="sh rv"><h2>Client <em>work</em></h2><p>All handled at Orion Edutech, with me as the client’s point of contact from the first conversation to delivery.</p></div>
+    <div class="list" id="list"></div>
+  </div>
+</section>
+
+<!-- SELECTED WORK -->
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(30px,4vw,56px)}
+.feat+.feat{border-top:1px solid var(--line)}
+.feat:nth-child(even) .stage{order:2}
+.stage{position:relative;aspect-ratio:5/4;border-radius:var(--r);background:radial-gradient(circle at 70% 0%,rgba(255,74,28,.55),transparent 60%),linear-gradient(160deg,#24151A,#121015);overflow:hidden;cursor:zoom-in;border:1px solid var(--line);padding:0;width:100%;display:block}
+.feat:nth-child(2) .stage{background:radial-gradient(circle at 30% 0%,rgba(255,195,211,.42),transparent 60%),linear-gradient(160deg,#1F171C,#121015)}
+.feat:nth-child(3) .stage{background:radial-gradient(circle at 70% 0%,rgba(255,229,138,.36),transparent 60%),linear-gradient(160deg,#1E1C14,#121015)}
+.stage img{position:absolute;width:38%;height:auto;aspect-ratio:612/792;object-fit:cover;object-position:top;top:14%;left:31%;border-radius:4px;box-shadow:0 24px 50px rgba(0,0,0,.55);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.stage img:nth-child(1){transform:translateX(-62%) rotate(-7deg) scale(.92)}
+.stage img:nth-child(2){transform:translateX(62%) rotate(7deg) scale(.92)}
+.stage img:nth-child(3){z-index:2}
+.stage:hover img:nth-child(1),.stage:focus-visible img:nth-child(1){transform:translateX(-80%) rotate(-10deg) scale(.92)}
+.stage:hover img:nth-child(2),.stage:focus-visible img:nth-child(2){transform:translateX(80%) rotate(10deg) scale(.92)}
+.stage:hover img:nth-child(3){transform:translateY(-4%) scale(1.03)}
+.open{position:absolute;right:16px;bottom:16px;z-index:3;background:#fff;color:#0A0A0C;font:600 13px Inter,sans-serif;padding:9px 15px;border-radius:99px;pointer-events:none}
+.stage:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.case{font:600 14px "Inter Tight",sans-serif;color:var(--red2);margin-bottom:14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.case span{color:var(--mute);font:500 14px Inter,sans-serif}
+.feat h3,.cfeat h3{font-size:clamp(30px,3.2vw,46px);margin-bottom:18px;letter-spacing:-.04em}
+.feat p,.cfeat p{color:var(--mute);margin:0 0 24px;font-size:17px}
+.specs{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 24px;margin:0 0 28px;padding-top:20px;border-top:1px solid var(--line);font-size:15px}
+.specs dt{color:var(--mute)}
+.specs dd{margin:0;font-weight:500}
+.tl{display:inline-flex;align-items:center;gap:8px;font:600 15px Inter,sans-serif;background:none;border:0;padding:0 0 4px;color:inherit;cursor:pointer;border-bottom:2px solid var(--red);text-decoration:none}
+.tl:hover{color:var(--red2)}
+.tl.alt2{border-bottom-color:rgba(255,255,255,.28)}
+.acts{display:flex;gap:28px;flex-wrap:wrap;align-items:center}
+@media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.feat:nth-child(even) .stage{order:0}}
+</style>
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sh rv"><h2>Selected <em>work</em></h2><p>Real pages from long-form content I wrote and produced. Open any piece to read it page by page.</p></div>
+    <div id="feats"></div>
+  </div>
+</section>
+
+<!-- CONCEPTS -->
+<style>
+.cfeat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(30px,4vw,56px)}
+.cfeat+.cfeat{border-top:1px solid var(--line)}
+.flip .shot{order:2}
+.shot{position:relative;aspect-ratio:5/4;border-radius:var(--r);background:linear-gradient(160deg,#1E1E24,#111115);display:flex;align-items:center;padding:7%;overflow:hidden;border:1px solid var(--line)}
+.shot::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(212,175,55,.4),transparent 65%);right:-20%;top:-30%}
+.flip .shot::before{background:radial-gradient(circle,rgba(200,241,105,.36),transparent 65%)}
+.win{position:relative;width:100%;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.6);background:#0B1312;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.shot:hover .win{transform:translateY(-2%) scale(1.01)}
+.chrome{display:flex;align-items:center;gap:6px;height:28px;padding:0 12px;background:#26252B;color:rgba(255,255,255,.6);font-size:12px}
+.chrome i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.22)}
+.chrome span{margin-left:8px}
+.vp{position:relative;aspect-ratio:16/10;overflow:hidden}
+.vp iframe{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none}
+.shotbtn{position:absolute;inset:0;z-index:2;background:none;border:0;cursor:zoom-in;border-radius:var(--r)}
+.shotbtn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.adsh{display:flex;justify-content:space-between;align-items:end;gap:8px 24px;flex-wrap:wrap;margin:clamp(30px,4vw,50px) 0 26px;padding-top:clamp(34px,4vw,52px);border-top:1px solid var(--line)}
+.adsh h3{font-size:clamp(30px,3.2vw,46px)}
+.adsh p{margin:0;color:var(--mute);max-width:44ch}
+.ads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ad{border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.ad:hover{transform:translateY(-6px);border-color:rgba(255,74,28,.5)}
+.ad .cr{aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:28px;border:0;width:100%;text-align:left;font:inherit}
+.ad button.cr{padding:0;cursor:zoom-in;background:#111}
+.ad button.cr img{width:100%;height:100%;object-fit:cover}
+.ad button.cr:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+.cr small{font-size:13px;font-weight:600;opacity:.8}
+.cr strong{display:block;font:600 clamp(30px,3vw,42px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em}
+.cr em{display:block;font:500 15px Inter,sans-serif;font-style:normal;opacity:.85;margin-top:14px;max-width:26ch}
+.ad .bd{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ad .k{font-size:13px;font-weight:600;color:var(--red2)}
+.ad h4{margin:0;font:600 20px/1.15 "Inter Tight",sans-serif;letter-spacing:-.02em}
+.ad p{margin:0;font-size:15px;color:var(--mute)}
+.ad ul{margin:0;padding-left:18px;font-size:14px;color:rgba(243,240,234,.86)}
+.ad li{margin-bottom:4px}
+.ad .ctab{margin-top:auto;align-self:flex-start;font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 12px}
+@media(max-width:960px){.cfeat{grid-template-columns:minmax(0,1fr)}.flip .shot{order:0}.ads{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ads{grid-template-columns:minmax(0,1fr)}.ad .cr{padding:22px}}
+</style>
+<section class="sec alt" id="concepts">
+  <div class="wrap">
+    <div class="sh rv"><h2>Concept <em>work</em></h2><p>Brands I named, positioned and wrote from the ground up: full landing pages and launch ads for real estate, education and food. Two are built as working pages you can click through.</p></div>
+    <article class="cfeat rv">
+      <div class="shot">
+        <div class="win"><div class="chrome"><i></i><i></i><i></i><span>Aurelia · New Town</span></div><div class="vp"><iframe name="pvthumb" scrolling="no" src="aurelia/index.html" loading="lazy" tabindex="-1" aria-hidden="true" title="Aurelia preview"></iframe></div></div>
+        <button type="button" class="shotbtn" data-pv="aurelia" aria-label="Open the Aurelia landing page"></button>
+        <span class="open">Open · live page</span>
+      </div>
+      <div>
+        <div class="case">Concept 01 <span>Landing page, written and built</span></div>
+        <h3>Aurelia, New Town</h3>
+        <p>A launch page for a 3 and 4 BHK luxury project in Kolkata. I named the project, positioned it for senior professionals and business families, wrote every section, and built it as a working page with an enquiry form and a brochure request.</p>
+        <dl class="specs"><dt>Format</dt><dd>Landing page, 8 sections, desktop and phone</dd><dt>Covers</dt><dd>Amenities, location, residences, investment case, lead form</dd><dt>My role</dt><dd>Naming, positioning, all copy and the page build</dd></dl>
+        <div class="acts"><button type="button" class="tl" data-pv="aurelia">Open the live page →</button><a class="tl alt2" href="aurelia/index.html">Full screen</a></div>
+      </div>
+    </article>
+    <article class="cfeat flip rv">
+      <div class="shot">
+        <div class="win"><div class="chrome"><i></i><i></i><i></i><span>Greenwood Academy</span></div><div class="vp"><iframe name="pvthumb2" scrolling="no" src="greenwood/index.html" loading="lazy" tabindex="-1" aria-hidden="true" title="Greenwood Academy preview"></iframe></div></div>
+        <button type="button" class="shotbtn" data-pv="greenwood" aria-label="Open the Greenwood Academy landing page"></button>
+        <span class="open">Open · live page</span>
+      </div>
+      <div>
+        <div class="case">Concept 02 <span>School admissions page, written and built</span></div>
+        <h3>Greenwood Academy</h3>
+        <p>An admissions page for a CBSE school in Kolkata, written for parents of children aged 3 to 12. It takes them from why parents choose the school through academics, campus and co-curriculars to a four-step enrolment journey, and ends in an enquiry form and prospectus request.</p>
+        <dl class="specs"><dt>Format</dt><dd>Landing page, 9 sections, desktop and phone</dd><dt>Covers</dt><dd>Parent promises, academics, campus, enrolment, enquiry form</dd><dt>My role</dt><dd>Naming, positioning, all copy and the page build</dd></dl>
+        <div class="acts"><button type="button" class="tl" data-pv="greenwood">Open the live page →</button><button type="button" class="tl alt2" data-s="grw">Read the copy</button></div>
+      </div>
+    </article>
+    <div class="adsh rv"><h3>Launch ads</h3><p>Social ad concepts for three new brands, each with a headline, body copy and call to action.</p></div>
+    <div class="ads" id="ads"></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.step{position:relative;border-radius:var(--r);padding:30px 28px 32px;background:var(--card);border:1px solid var(--line);overflow:hidden;transition:transform .4s,border-color .4s,background .4s}
+.step:hover{transform:translateY(-6px);border-color:rgba(255,74,28,.55);background:linear-gradient(160deg,#2A1610,var(--card) 60%)}
+.step b{display:block;font:600 clamp(64px,6vw,92px)/.8 "Inter Tight",sans-serif;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.3px var(--red);margin-bottom:28px}
+.step h3{font-size:25px;margin-bottom:8px}
+.step p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sh rv"><h2>How I run <em>a project</em></h2><p>The same six steps behind every handbook, script and deck above. I hold the dates, even when that means extra hours on a tight deadline.</p></div>
+    <div class="steps">
+      <div class="step rv"><b>01</b><h3>Brief</h3><p>Gather requirements from the client and agree what done looks like.</p></div>
+      <div class="step rv"><b>02</b><h3>Plan</h3><p>Set timelines, owners and one tracker everyone works from.</p></div>
+      <div class="step rv"><b>03</b><h3>Create</h3><p>Write and shape the content, and lead the team producing it.</p></div>
+      <div class="step rv"><b>04</b><h3>Check</h3><p>Quality-check every page against the brief and standards.</p></div>
+      <div class="step rv"><b>05</b><h3>Align</h3><p>Review with client leadership, take feedback, close the loop.</p></div>
+      <div class="step rv"><b>06</b><h3>Deliver</h3><p>Hand over on time, then support the client through execution.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<style>
+.xp{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(36px,6vw,90px)}
+.tline{position:relative;padding-left:34px}
+.tline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(var(--red),rgba(255,74,28,.15))}
+.job{position:relative;padding-bottom:40px}
+.job::before{content:"";position:absolute;left:-34px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg2);border:2px solid var(--red)}
+.job:first-child::before{background:var(--red);box-shadow:0 0 0 6px rgba(255,74,28,.2)}
+.job .d{font:600 13px "Inter Tight",sans-serif;color:var(--red2);letter-spacing:.04em}
+.job h3{font-size:clamp(23px,2.2vw,30px);margin:8px 0 4px}
+.job .o{color:var(--mute);margin:0 0 14px;font-weight:500}
+.job ul{margin:0;padding-left:18px;font-size:16px;color:rgba(243,240,234,.86)}
+.job li{margin-bottom:6px}
+.side{display:grid;gap:14px;align-content:start}
+.card{border-radius:var(--r);padding:24px 26px;background:var(--card);border:1px solid var(--line)}
+.card h3{font:500 14px Inter,sans-serif;letter-spacing:0;color:var(--mute);margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:7px 14px;font-size:14px;font-weight:500;transition:background .2s,border-color .2s}
+.chips span:hover{background:var(--red);border-color:var(--red)}
+.card.look{background:linear-gradient(150deg,rgba(255,74,28,.22),var(--card) 70%);border-color:rgba(255,74,28,.4)}
+.card.look h3{color:var(--red2)}
+.card p{margin:0;font-size:16px}
+.card p+p{margin-top:6px}
+@media(max-width:900px){.xp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec alt" id="experience">
+  <div class="wrap">
+    <div class="sh rv"><h2>Experience <em>&amp; craft</em></h2><p>From a travel app’s growth team to running national institutional projects.</p></div>
+    <div class="xp">
+      <div class="tline rv">
+        <div class="job"><span class="d">FEB 2025 – PRESENT</span><h3>Content &amp; Project Coordinator</h3><p class="o">Orion Edutech</p>
+          <ul><li>Manage client projects end to end for FICCI, NASSCOM Foundation, MEPSC, AMHSSC, FICSI and Peerless Hospital.</li><li>Lead content and book creation for skill councils, including AI-focused content, and manage client-side teams.</li><li>Gather requirements, set timelines and run trackers; write video scripts and executive decks.</li><li>Deliver to tight deadlines, putting in extra hours when a project needs it.</li></ul></div>
+        <div class="job"><span class="d">2024 – 2025</span><h3>Content Strategist &amp; Copywriter</h3><p class="o">Scribletopia</p>
+          <ul><li>Planned content strategy and wrote copy across audiences and formats.</li><li>Researched audiences and competitors to shape messaging.</li></ul></div>
+        <div class="job"><span class="d">2018 – 2020</span><h3>Marketing &amp; Growth Intern</h3><p class="o">Travello (travel app)</p>
+          <ul><li>Supported marketing and growth for a consumer travel app.</li></ul></div>
+      </div>
+      <div class="side rv">
+        <div class="card"><h3>What I do</h3><div class="chips"><span>Content marketing</span><span>Long-form &amp; instructional writing</span><span>Scriptwriting</span><span>Communications &amp; PR writing</span><span>Client servicing</span><span>Project management</span><span>Stakeholder management</span><span>Team coordination</span><span>Quality control</span><span>Research</span><span>Presentation decks</span></div></div>
+        <div class="card"><h3>Tools</h3><div class="chips"><span>Canva</span><span>MS Word</span><span>Excel</span><span>PowerPoint</span></div></div>
+        <div class="card"><h3>Education</h3><p>MBA in Marketing (online, in progress), Manipal University Jaipur</p><p>B.Com (Hons) Marketing</p></div>
+        <div class="card look"><h3>Looking for</h3><p>Content marketing, communications &amp; PR, client servicing and project management roles, with a path into management. Kolkata, Delhi NCR, Mumbai, Bangalore or remote.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<style>
+.contact{padding:clamp(90px,12vw,170px) 0 0;position:relative;overflow:hidden;isolation:isolate}
+.contact::before{content:"";position:absolute;z-index:-1;left:50%;top:38%;width:90vw;max-width:1200px;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,74,28,.3),rgba(255,74,28,.06) 45%,transparent 66%)}
+.contact .lab{margin-bottom:26px}
+.contact h2{font-size:clamp(52px,8.4vw,170px);line-height:.92;letter-spacing:-.055em}
+.contact h2 em{color:var(--red2)}
+.cintro{font-size:clamp(17px,1.4vw,20px);color:var(--mute);max-width:48ch;margin:26px 0 clamp(44px,6vw,72px)}
+.cwrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(30px,5vw,72px);align-items:center}
+.stagec{perspective:1200px;display:grid;place-items:center;padding:20px 0}
+.bcard{position:relative;width:min(100%,600px);aspect-ratio:1.72;border-radius:22px;padding:clamp(20px,2.6vw,32px);background:radial-gradient(circle at 85% 0%,rgba(255,74,28,.55),transparent 55%),linear-gradient(145deg,#1F1C22,#0E0D10 70%);border:1px solid rgba(255,255,255,.14);box-shadow:0 60px 120px -40px rgba(255,74,28,.45),0 30px 60px -20px rgba(0,0,0,.9);transform:rotateX(var(--rx,8deg)) rotateY(var(--ry,-14deg));transform-style:preserve-3d;transition:transform .25s ease-out;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.bcard::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.14) 48%,transparent 60%);transform:translateX(var(--sx,-30%));transition:transform .25s ease-out;pointer-events:none}
+.bc-top{display:flex;justify-content:space-between;align-items:flex-start}
+.bc-mono{width:52px;height:52px;border-radius:50%;background:var(--red);display:grid;place-items:center;font:700 18px "Inter Tight",sans-serif;color:#fff}
+.bc-chip{font:500 12px Inter,sans-serif;color:#7BE3A8;display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:99px;background:rgba(32,194,107,.12)}
+.bc-chip i{width:6px;height:6px;border-radius:50%;background:#20C26B}
+.bc-name{font:600 clamp(26px,2.8vw,36px)/1 "Inter Tight",sans-serif;letter-spacing:-.035em}
+.bc-role{font:400 clamp(15px,1.4vw,18px) "Instrument Serif",serif;font-style:italic;color:var(--red2);margin-top:6px}
+.bc-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:clamp(11px,1vw,13px);color:rgba(243,240,234,.7);border-top:1px solid rgba(255,255,255,.12);padding-top:12px}
+.rows{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:18px;padding:18px 20px;border-radius:20px;background:rgba(23,23,28,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);text-decoration:none;color:inherit;transition:border-color .3s,transform .3s,background .3s}
+.row:hover{border-color:rgba(255,74,28,.6);transform:translateX(6px);background:rgba(40,22,18,.75)}
+.ri{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,.06);border:1px solid var(--line);transition:background .3s}
+.ri svg{width:22px;height:22px}
+.row:hover .ri{background:var(--red);border-color:var(--red)}
+.rk{display:block;font-size:13px;color:var(--mute);margin-bottom:2px}
+.rv2{display:block;font:600 clamp(18px,1.7vw,23px)/1.2 "Inter Tight",sans-serif;letter-spacing:-.02em;overflow-wrap:anywhere}
+.ra{font:600 13px Inter,sans-serif;padding:10px 15px;border-radius:99px;border:1px solid rgba(255,255,255,.22);background:none;color:var(--tx);cursor:pointer;min-height:44px;white-space:nowrap;transition:background .2s,color .2s}
+.ra:hover{background:#fff;color:#0A0A0C}
+.ra.go{background:var(--red);border-color:var(--red);color:#fff}
+@media(max-width:960px){.cwrap{grid-template-columns:minmax(0,1fr)}.bcard{transform:rotateX(6deg) rotateY(-8deg)}}
+@media(max-width:520px){.row{grid-template-columns:44px minmax(0,1fr);padding:16px}.ri{width:44px;height:44px}.ra{grid-column:2;justify-self:start}}
+.endmark{position:relative;text-align:center;margin-top:clamp(60px,8vw,110px)}
+.endmark::before{content:"";position:absolute;left:50%;top:55%;width:70%;height:70%;transform:translate(-50%,-50%);background:radial-gradient(ellipse,rgba(255,74,28,.35),transparent 70%);filter:blur(30px);z-index:-1}
+.mark{display:block;font:600 clamp(54px,14.2vw,290px)/.86 "Inter Tight",sans-serif;letter-spacing:-.06em;margin:0;white-space:nowrap;color:transparent;background:linear-gradient(180deg,#FFFFFF 0%,#FFD2C4 38%,rgba(255,138,101,.55) 70%,rgba(255,74,28,0) 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 28px rgba(255,74,28,.45));animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{filter:drop-shadow(0 0 48px rgba(255,74,28,.7))}}
+.frow{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.frow .thx{color:var(--tx);font:500 16px Inter,sans-serif}
+.frow .thx em{color:var(--red2);font-size:1.15em}
+.totop{display:inline-flex;align-items:center;gap:8px;color:var(--tx);text-decoration:none;font-weight:600;padding:10px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.22);min-height:44px}
+.totop:hover{background:var(--red);border-color:var(--red)}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="lab rv">Get in touch</span>
+    <h2 class="rv">Let’s make something<br><em>people remember.</em></h2>
+    <p class="cintro rv">Hiring for content, communications, client servicing or project roles? I’d love to hear about it.</p>
+    <div class="cwrap">
+      <div class="stagec rv" id="stagec">
+        <div class="bcard" id="bcard" aria-hidden="true">
+          <div class="bc-top"><span class="bc-mono">JG</span><span class="bc-chip"><i></i>Open to new roles</span></div>
+          <div><div class="bc-name">Jessica Gulati</div><div class="bc-role">Content · Communications · Client projects</div></div>
+          <div class="bc-foot"><span>jessgulati163@gmail.com</span><span>+91 80177 50385</span><span>Kolkata, India</span></div>
+        </div>
+      </div>
+      <div class="rows rv">
+        <div class="row"><span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg></span><a href="mailto:jessgulati163@gmail.com?subject=Opportunity%20for%20Jessica%20Gulati" style="text-decoration:none"><span class="rk">Email</span><span class="rv2">jessgulati163@gmail.com</span></a><button type="button" class="ra go" id="copy">Copy email</button></div>
+        <div class="row"><span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><a href="tel:+918017750385" style="text-decoration:none"><span class="rk">Phone</span><span class="rv2">+91 80177 50385</span></a><button type="button" class="ra" id="copyp">Copy number</button></div>
+        <a class="row" href="https://www.linkedin.com/in/jessicagulati/"><span class="ri"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.65V21h-4z"/></svg></span><span><span class="rk">LinkedIn</span><span class="rv2">in/jessicagulati</span></span><span class="ra">View profile ↗</span></a>
+        <div class="row"><span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><span class="rk">Location</span><span class="rv2">Kolkata, India</span></span><span class="bc-chip" style="padding:10px 14px"><i></i>Open to relocating</span></div>
+      </div>
+    </div>
+    <div class="endmark" aria-hidden="true"><span class="mark">Jessica Gulati</span></div>
+    <div class="frow"><span class="thx">Thanks for scrolling. <em>Let’s talk soon.</em></span><span>© 2026 Jessica Gulati · Content · Communications · Client projects</span><a class="totop" href="#">Back to top ↑</a></div>
+  </div>
+</section>
+
+<!-- OVERLAYS -->
+<style>
+.lb{position:fixed;inset:0;background:rgba(10,8,10,.94);z-index:90;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:calc(12px + env(safe-area-inset-top,0px)) 12px calc(12px + env(safe-area-inset-bottom,0px))}
+.lb[hidden]{display:none}
+.lb .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#fff;font-size:14px;padding:0 4px 12px}
+.lb button{min-width:44px;height:44px;border-radius:22px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:500 15px Inter,sans-serif;cursor:pointer;padding:0 16px}
+.lb button:hover{border-color:#fff}
+.lb .view{overflow:auto;display:flex;justify-content:center;align-items:flex-start}
+.lb .view img{max-width:min(880px,100%);height:auto;background:#fff;border-radius:6px}
+.lb .thumbs{display:flex;gap:8px;overflow-x:auto;padding-top:12px;justify-content:center}
+.lb .thumbs button{padding:0;width:44px;height:58px;border-radius:4px;overflow:hidden;border:2px solid transparent;flex:0 0 auto;opacity:.55}
+.lb .thumbs button[aria-current=true]{border-color:var(--red);opacity:1}
+.lb .thumbs img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.pv{grid-template-rows:auto minmax(0,1fr)}
+.pvv{display:flex;justify-content:center;min-height:0}
+.pvv iframe{width:100%;height:100%;border:0;border-radius:10px;background:#0B1312}
+.pv.m .pvv iframe{width:390px;max-width:100%}
+.pv .pvt[aria-pressed=true]{background:#fff;color:#0A0A0C;border-color:#fff}
+@media(max-width:600px){.pvt{display:none}}
+</style>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Page viewer">
+  <div class="bar"><span id="lbt"></span><div style="display:flex;gap:8px"><button id="lbp" aria-label="Previous page">←</button><button id="lbn" aria-label="Next page">→</button><button id="lbc">Close</button></div></div>
+  <div class="view"><img id="lbi" alt=""></div>
+  <div class="thumbs" id="lbth"></div>
+</div>
+<div class="lb pv" id="pv" hidden role="dialog" aria-modal="true" aria-label="Live page">
+  <div class="bar"><span id="pvtt">Live page</span><div style="display:flex;gap:8px"><button type="button" class="pvt" id="pvd" aria-pressed="true">Desktop</button><button type="button" class="pvt" id="pvm" aria-pressed="false">Phone</button><button type="button" id="pvc">Close</button></div></div>
+  <div class="pvv"><iframe name="pvfull" id="pvf" title="Live page"></iframe></div>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// nav background
+const top=$('top');const onScroll=()=>top.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// ticker
+const C=['FICCI','NASSCOM Foundation','MEPSC','AMHSSC','FICSI','Peerless Hospital'];
+$('tick').innerHTML=[...C,...C].map(c=>`<span>${c}</span>`).join('');
+
+// client list
+const L=[
+ ['MEPSC','Management & Entrepreneurship and Professional Skills Council','Led the council’s organisational upgrade around AI. I owned all the content and book creation and managed their internal team through to delivery.','Praised by MEPSC senior management','Project lead · Content · Team management','https://www.mepsc.in/','mepsc.in'],
+ ['AMHSSC','Apparel, Made-Ups & Home Furnishing Sector Skill Council','Ran the same end-to-end upgrade for the apparel sector, including the learner handbooks and the complete AI content.','','Project lead · Books · AI content','https://www.sscamh.com/','sscamh.com'],
+ ['NASSCOM Foundation','Social impact arm of NASSCOM','Managed the project end to end, from coordination and client handling to writing the scripts for their videos.','','Project management · Scriptwriting','https://www.nasscomfoundation.org/','nasscomfoundation.org'],
+ ['FICSI','Food Industry Council for Skills and Innovation','Created content including books, then worked with FICSI’s own clients after delivery to carry the project through execution.','','Content · Books · Client coordination','https://www.ficsi.in/','ficsi.in'],
+ ['FICCI','Federation of Indian Chambers of Commerce & Industry','Coordinated directly with FICCI on the process of entering and being approved as an awarding body.','','Stakeholder coordination','https://ficci.in/','ficci.in'],
+ ['Peerless Hospital','Hospital, Kolkata','Created presentation decks for the hospital.','','Presentation design','','']
+];
+const esc=t=>t.replace(/&/g,'&amp;');
+$('list').innerHTML=L.map(([n,f,d,note,sc,u,ut],i)=>`<div class="cl rv"><span class="n">0${i+1}</span><div><h3>${esc(n)}</h3><div class="full">${esc(f)}</div></div><div><p>${d}</p>${note?`<span class="note">${note}</span>`:''}</div><div class="scope"><span>${sc}</span>${u?`<a href="${u}">${ut} ↗</a>`:''}</div></div>`).join('');
+
+// selected work
+const S=[
+ {id:"amh",kind:"Learner handbook · for AMHSSC",title:"Fabric Cutter",
+  text:"A complete training handbook for new fabric cutters, written for the Apparel, Made-Ups & Home Furnishing Sector Skill Council. It moves from the size of India's apparel industry through fabrics, tools, spreading, markers and cutting, with tables and photos on almost every page.",
+  specs:[["Format","Participant handbook, 52 pages"],["Client","AMHSSC"],["My role","Research, writing, structure and visual layout"]],p:[19,9,23,29,37,46,21,3,6],c:[23,37,19]},
+ {id:"ent",kind:"Learning content · Entrepreneurship",title:"Enterprise incubation and set-up",
+  text:"A chapter on starting and growing an enterprise, focused on women entrepreneurs. It covers sectors from agro-based to textiles, a sample business plan, government schemes such as PMEGP, funding routes, NGO partnerships and the registrations a new business needs.",
+  specs:[["Format","Learning chapter, 26 pages"],["Focus","Entrepreneurship and business set-up"],["My role","Research, writing, data and charts"]],p:[8,6,9,11,5,13,3],c:[9,6,8]},
+ {id:"rep",kind:"Research report",title:"Globally Responsible Engineering Challenge",
+  text:"A project report proposing water-based centralised cooling for commercial buildings in Egypt, with an executive summary, PESTLE analysis, stakeholder, change and risk management, an execution plan, and appendices covering a stakeholder matrix, change request and risk register.",
+  specs:[["Format","Project report, 27 pages"],["Covers","PESTLE, stakeholders, risk, execution"],["My role","Research, analysis and report writing"]],p:[27,6,2,7,13,14,24,26,1],c:[6,26,27]},
+ {id:"grw",cx:1,title:"Greenwood Academy · copy",p:[5,6,7],c:[6,7,5]},
+ {id:"gt",cx:1,title:"The Grill & Table",p:[1],c:[1]}
+];
+$('feats').innerHTML=S.filter(s=>!s.cx).map((s,i)=>`<article class="feat rv"><button type="button" class="stage" data-s="${s.id}" aria-label="Open ${s.title}, ${s.p.length} pages">${s.c.map(n=>`<img src="img/${s.id}-${n}.jpg" alt="" width="935" height="1210" loading="lazy">`).join('')}<span class="open">Open · ${s.p.length} pages</span></button><div><div class="case">Case 0${i+1} <span>${s.kind}</span></div><h3>${s.title}</h3><p>${s.text}</p><dl class="specs">${s.specs.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><button type="button" class="tl" data-s="${s.id}">Read the pages →</button></div></article>`).join('');
+
+// ads
+const A=[
+ {brand:"The Grill &amp; Table",img:"gt",type:"Restaurant launch · Social ad",lead:"Kolkata, upgrade your weekend plans with an all-you-can-eat spread made for sharing. Come hungry and leave happy!",pts:["Sizzling live grill: kebabs, tikkas and grilled favourites straight off the flame","Multi-cuisine spread: North Indian, Asian, Continental and Kolkata classics","Decadent dessert bar: warm brownies, pastries, ice creams and mithai","Built for groups: spacious, family-friendly seating"],cta:"Book Now · Weekend buffet, Sat &amp; Sun"},
+ {brand:"Maplewood International School",bg:"#24543f",fg:"#fff6df",head:"Where little minds grow big!",sub:"Admissions open for 2026–27 · Nursery to Class V",type:"School admissions · Social ad",lead:"Give your child a joyful start where learning feels like an adventure and every milestone is celebrated.",pts:["CBSE curriculum: future-ready academics that spark curiosity","Safe, caring campus with 24/7 security and child-safe spaces","Experienced faculty who give every child personal attention","Holistic learning: academics, sports, arts and life skills"],cta:"Learn More · Limited seats per batch"},
+ {brand:"The Grandeur · New Town",bg:"#2a2621",fg:"#f1e6d2",head:"Elevate your everyday.",sub:"Luxury 2, 3 &amp; 4 BHK apartments now launching",type:"Real estate launch · Instagram ad",lead:"Your dream home just got an upgrade: modern luxury, lush nature and unmatched connectivity in Kolkata's most happening neighbourhood.",pts:["Sunlit, spacious homes with private balconies and skyline views","Infinity pool, rooftop lounge, fitness centre and social zones","Landscaped jogging tracks and quiet outdoor nooks","Minutes from IT hubs, schools, hospitals and the upcoming Metro"],cta:"Learn More · Book a private site tour"}
+];
+$('ads').innerHTML=A.map(a=>`<article class="ad rv">${a.img?`<button type="button" class="cr" data-s="${a.img}" aria-label="Open the ${a.brand} ad"><img src="img/${a.img}-1.jpg" alt="${a.brand} social ad" width="900" height="900" loading="lazy"></button>`:`<div class="cr" style="background:radial-gradient(circle at 88% 8%,rgba(255,255,255,.16),transparent 45%),${a.bg};color:${a.fg}"><small>${a.brand}</small><div><strong>${a.head}</strong><em>${a.sub}</em></div></div>`}<div class="bd"><div class="k">${a.type}</div><h4>${a.brand}</h4><p>${a.lead}</p><ul>${a.pts.map(p=>`<li>${p}</li>`).join('')}</ul><span class="ctab">${a.cta}</span></div></article>`).join('');
+
+// live page previews
+const fit=new ResizeObserver(es=>es.forEach(e=>{const f=e.target.querySelector('iframe');if(f)f.style.transform=`scale(${e.target.clientWidth/1280})`}));
+document.querySelectorAll('.vp').forEach(v=>fit.observe(v));
+const PV={aurelia:['aurelia/index.html','Aurelia, New Town · live page'],greenwood:['greenwood/index.html','Greenwood Academy · live page']};
+const pv=$('pv'),pvf=$('pvf');let pvLast=null;
+const pvMode=m=>{pv.classList.toggle('m',m);$('pvm').setAttribute('aria-pressed',m);$('pvd').setAttribute('aria-pressed',!m)};
+const pvClose=()=>{pv.hidden=true;document.body.style.overflow='';if(pvLast)pvLast.focus()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pv]');if(!b)return;pvLast=b;const v=PV[b.dataset.pv]||PV.aurelia;if(pvf.getAttribute('src')!==v[0])pvf.src=v[0];$('pvtt').textContent=v[1];pv.setAttribute('aria-label',v[1]);pv.hidden=false;document.body.style.overflow='hidden';$('pvc').focus()});
+$('pvc').onclick=pvClose;$('pvd').onclick=()=>pvMode(false);$('pvm').onclick=()=>pvMode(true);
+
+// page viewer
+const lb=$('lb'),lbi=$('lbi'),lbt=$('lbt'),th=$('lbth');
+let cur=null,ix=0,last=null;
+const show=()=>{const n=cur.p[ix];lbi.src=`img/${cur.id}-${n}.jpg`;lbi.alt=`${cur.title}, page ${n}`;lbt.textContent=cur.p.length>1?`${cur.title} · page ${n}`:cur.title;lb.querySelector('.view').scrollTop=0;[...th.children].forEach((b,i)=>b.setAttribute('aria-current',i===ix))};
+const open=id=>{cur=S.find(x=>x.id===id);if(!cur)return;ix=0;th.innerHTML=cur.p.length>1?cur.p.map((n,i)=>`<button type="button" data-i="${i}" aria-label="Page ${n}"><img src="img/${cur.id}-${n}.jpg" alt=""></button>`).join(''):'';show();lb.hidden=false;document.body.style.overflow='hidden';$('lbc').focus()};
+const close=()=>{lb.hidden=true;document.body.style.overflow='';if(last)last.focus()};
+const step=d=>{ix=(ix+d+cur.p.length)%cur.p.length;show()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){last=b;open(b.dataset.s)}});
+th.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){ix=+b.dataset.i;show()}});
+$('lbc').onclick=close;$('lbp').onclick=()=>step(-1);$('lbn').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('view'))close()});
+document.addEventListener('keydown',e=>{
+  if(!pv.hidden&&e.key==='Escape'){pvClose();return}
+  if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+
+// copy email
+const cp=(id,val,lbl)=>$(id).addEventListener('click',async()=>{const b=$(id);try{await navigator.clipboard.writeText(val);b.textContent='Copied ✓'}catch(err){b.textContent=val}setTimeout(()=>b.textContent=lbl,2200)});
+cp('copy','jessgulati163@gmail.com','Copy email');cp('copyp','+91 80177 50385','Copy number');
+const st=$('stagec'),bc=$('bcard');
+if(!reduce&&matchMedia('(hover:hover)').matches){st.addEventListener('pointermove',e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;bc.style.setProperty('--ry',(x*22)+'deg');bc.style.setProperty('--rx',(-y*16)+'deg');bc.style.setProperty('--sx',(x*120)+'%')});st.addEventListener('pointerleave',()=>{['--rx','--ry','--sx'].forEach(k=>bc.style.removeProperty(k))})}
+
+// reveal + count up
+const count=el=>{const n=+el.dataset.n;if(reduce){el.textContent=n;return}const t0=performance.now(),d=1300;const f=t=>{const p=Math.min(1,(t-t0)/d);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const rv=[...document.querySelectorAll('.rv')];
+if('IntersectionObserver' in window&&!reduce){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}),{threshold:.1,rootMargin:'0px 0px -30px 0px'});
+  rv.forEach(el=>io.observe(el));
+}else rv.forEach(el=>el.classList.add('in'));
+}
+</script>
+</body>
+</html>

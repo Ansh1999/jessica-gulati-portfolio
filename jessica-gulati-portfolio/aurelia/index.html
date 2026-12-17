@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurelia • New Town | 3 & 4 BHK Luxury Smart Residences in Kolkata</title>
+    <meta name="claude:search" content="A concept landing page for a fictional luxury apartment project in New Town, Kolkata. Dark emerald and gold design with amenities, location, residences, investment points and a site-visit enquiry form. Real estate launch page, property microsite.">
+    <!-- Tailwind CSS -->
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="../lib/lucide.min.js"></script>
+    <link rel="stylesheet" href="../aurelia/tw.css">
+    <style>
+        /* Custom subtle luxury styling */
+        html { scroll-padding-top: 88px; }
+        body {
+            background-color: #0B1312;
+            color: #F5EFE6;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #F3DFA2 0%, #D4AF37 50%, #B68F25 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-btn {
+            background: linear-gradient(135deg, #E2C368 0%, #C59B27 100%);
+            color: #0B1312;
+            transition: all 0.3s ease;
+        }
+        .gold-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(212, 175, 55, 0.4);
+            filter: brightness(1.05);
+        }
+        .glass-card {
+            background: rgba(21, 37, 34, 0.65);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.18);
+            transition: all 0.35s ease;
+        }
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 0.5);
+            transform: translateY(-4px);
+        }
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(11, 19, 18, 0.65), rgba(11, 19, 18, 0.85) 75%, #0B1312 100%),
+                              url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900' preserveAspectRatio='xMidYMax slice'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23101d1b'/%3E%3Cstop offset='.7' stop-color='%23243a2f'/%3E%3Cstop offset='1' stop-color='%23a8832a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1600' height='900' fill='url(%23s)'/%3E%3Ccircle cx='1180' cy='610' r='120' fill='%23d4af37' opacity='.35'/%3E%3Cg fill='%230b1312'%3E%3Crect x='60' y='420' width='120' height='480'/%3E%3Crect x='200' y='300' width='150' height='600'/%3E%3Crect x='380' y='480' width='110' height='420'/%3E%3Crect x='860' y='220' width='170' height='680'/%3E%3Crect x='1050' y='360' width='130' height='540'/%3E%3Crect x='1210' y='260' width='160' height='640'/%3E%3Crect x='1400' y='450' width='140' height='450'/%3E%3C/g%3E%3Cg fill='%23e8cc75' opacity='.55'%3E%3Crect x='225' y='340' width='14' height='10'/%3E%3Crect x='265' y='380' width='14' height='10'/%3E%3Crect x='305' y='420' width='14' height='10'/%3E%3Crect x='250' y='500' width='14' height='10'/%3E%3Crect x='890' y='260' width='14' height='10'/%3E%3Crect x='950' y='320' width='14' height='10'/%3E%3Crect x='990' y='400' width='14' height='10'/%3E%3Crect x='920' y='480' width='14' height='10'/%3E%3Crect x='1240' y='300' width='14' height='10'/%3E%3Crect x='1300' y='360' width='14' height='10'/%3E%3Crect x='1330' y='440' width='14' height='10'/%3E%3Crect x='1080' y='420' width='14' height='10'/%3E%3Crect x='1120' y='520' width='14' height='10'/%3E%3Crect x='410' y='540' width='14' height='10'/%3E%3Crect x='100' y='480' width='14' height='10'/%3E%3Crect x='1430' y='500' width='14' height='10'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+    <!-- 1. Sticky Top Navigation -->
+    <a href="../index.html#concepts" target="_top" id="backlink" style="position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;background:#F5EFE6;color:#0B1312;font:600 13px 'Plus Jakarta Sans',sans-serif;padding:10px 16px;border-radius:999px;text-decoration:none;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.35)">Concept by Jessica Gulati · Back to portfolio</a>
+    <script>if(window.name.indexOf("pv")===0)document.getElementById("backlink").remove()</script>
+    <header class="fixed top-0 left-0 right-0 z-50 bg-obsidian/85 backdrop-blur-md border-b border-gold/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-9 h-9 rounded-lg border border-gold/60 flex items-center justify-center bg-emeraldDark group-hover:border-gold transition">
+                    <span class="font-serif text-gold text-xl font-bold">A</span>
+                </div>
+                <div>
+                    <span class="font-serif text-lg sm:text-xl tracking-widest font-semibold text-champagne block leading-none">AURELIA</span>
+                    <span class="text-[10px] tracking-[0.28em] text-gold uppercase block mt-1">New Town • Kolkata</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm text-champagne/80 font-medium">
+                <a href="#overview" class="hover:text-gold transition">Overview</a>
+                <a href="#amenities" class="hover:text-gold transition">Amenities</a>
+                <a href="#location" class="hover:text-gold transition">Location</a>
+                <a href="#residences" class="hover:text-gold transition">Residences</a>
+                <a href="#invest" class="hover:text-gold transition">Why Invest</a>
+            </nav>
+
+            <!-- CTA Button -->
+            <div class="flex items-center space-x-3">
+                <a href="#enquire" class="gold-btn px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide shadow-lg">
+                    Book Private Visit
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="hero-bg relative min-h-screen flex items-center pt-24 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-3xl">
+                <!-- Pre-Launch Pill -->
+                <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-emeraldDark/90 border border-gold/40 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                    <span class="text-xs uppercase tracking-[0.2em] text-goldLight font-medium">Phase 1 Pre-Launch • Only 60 Residences</span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-semibold leading-[1.12] text-champagne mb-6">
+                    Above the Rush.<br>
+                    <span class="gold-gradient-text italic font-normal">Beyond Ordinary Living.</span>
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="text-base sm:text-lg lg:text-xl text-champagne/85 font-light leading-relaxed mb-9 max-w-2xl">
+                    Presenting <strong class="font-semibold text-white">Aurelia</strong>—ultra-spacious <strong class="font-semibold text-goldLight">3 &amp; 4 BHK luxury smart residences</strong> in the heart of New Town, Kolkata, crafted for visionaries, leaders, and discerning families.
+                </p>
+
+                <!-- Primary CTAs -->
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#enquire" class="gold-btn px-8 py-4 rounded-xl text-center font-semibold text-sm sm:text-base flex items-center justify-center space-x-2">
+                        <span>Schedule a Private Site Visit</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <button onclick="openBrochureModal()" class="px-8 py-4 rounded-xl border border-gold/50 bg-obsidian/60 hover:bg-emeraldDark text-champagne font-medium text-sm sm:text-base transition flex items-center justify-center space-x-2">
+                        <i data-lucide="download" class="w-4 h-4 text-gold"></i>
+                        <span>Download E-Brochure &amp; Floor Plans</span>
+                    </button>
+                </div>
+
+                <!-- Trust Micro-Badges -->
+                <div class="mt-12 pt-8 border-t border-white/10 grid grid-cols-3 gap-4 max-w-xl">
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl text-gold font-semibold">3 &amp; 4 BHK</p>
+                        <p class="text-xs text-mutedText mt-1">3-Side Open Sky Suites</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl text-gold font-semibold">35,000</p>
+                        <p class="text-xs text-mutedText mt-1">Sq. Ft. Signature Clubhouse</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl text-gold font-semibold">12 Mins</p>
+                        <p class="text-xs text-mutedText mt-1">From NSCBI Airport</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Project Overview -->
+    <section id="overview" class="py-20 bg-obsidian border-t border-gold/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6">
+                    <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold">The Sanctuary</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-champagne mt-3 mb-6 leading-tight">
+                        A Private Enclave Built for Those Who Lead
+                    </h2>
+                    <p class="text-mutedText leading-relaxed text-base sm:text-lg mb-8">
+                        You’ve worked hard to build a life of distinction—your home should reflect every bit of it. Spread across a serene, low-density enclave in New Town, <span class="text-champagne font-medium">Aurelia</span> blends architectural elegance, resort-style indulgence, and next-generation home automation with sweeping skyline views.
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="flex items-start space-x-3 bg-emeraldDark/70 p-4 rounded-xl border border-gold/15">
+                            <i data-lucide="wind" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>
+                            <div>
+                                <h4 class="text-sm font-semibold text-champagne">3-Side Open Ventilation</h4>
+                                <p class="text-xs text-mutedText mt-1">Abundant natural light &amp; cross-breeze in every room.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3 bg-emeraldDark/70 p-4 rounded-xl border border-gold/15">
+                            <i data-lucide="shield-check" class="w-5 h-5 text-gold shrink-0 mt-0.5"></i>
+                            <div>
+                                <h4 class="text-sm font-semibold text-champagne">Low-Density Gated Living</h4>
+                                <p class="text-xs text-mutedText mt-1">Quiet exclusivity with private-lobby elevators.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Architectural Showcase Card -->
+                <div class="lg:col-span-6">
+                    <div class="relative rounded-2xl overflow-hidden border border-gold/25 shadow-2xl">
+                        <div class="w-full h-[380px] sm:h-[440px]" role="img" aria-label="Illustration of Aurelia towers at dusk" style="background:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900' preserveAspectRatio='xMidYMax slice'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23101d1b'/%3E%3Cstop offset='.7' stop-color='%23243a2f'/%3E%3Cstop offset='1' stop-color='%23a8832a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1600' height='900' fill='url(%23s)'/%3E%3Ccircle cx='1180' cy='610' r='120' fill='%23d4af37' opacity='.35'/%3E%3Cg fill='%230b1312'%3E%3Crect x='60' y='420' width='120' height='480'/%3E%3Crect x='200' y='300' width='150' height='600'/%3E%3Crect x='380' y='480' width='110' height='420'/%3E%3Crect x='860' y='220' width='170' height='680'/%3E%3Crect x='1050' y='360' width='130' height='540'/%3E%3Crect x='1210' y='260' width='160' height='640'/%3E%3Crect x='1400' y='450' width='140' height='450'/%3E%3C/g%3E%3Cg fill='%23e8cc75' opacity='.55'%3E%3Crect x='225' y='340' width='14' height='10'/%3E%3Crect x='265' y='380' width='14' height='10'/%3E%3Crect x='305' y='420' width='14' height='10'/%3E%3Crect x='250' y='500' width='14' height='10'/%3E%3Crect x='890' y='260' width='14' height='10'/%3E%3Crect x='950' y='320' width='14' height='10'/%3E%3Crect x='990' y='400' width='14' height='10'/%3E%3Crect x='920' y='480' width='14' height='10'/%3E%3Crect x='1240' y='300' width='14' height='10'/%3E%3Crect x='1300' y='360' width='14' height='10'/%3E%3Crect x='1330' y='440' width='14' height='10'/%3E%3Crect x='1080' y='420' width='14' height='10'/%3E%3Crect x='1120' y='520' width='14' height='10'/%3E%3Crect x='410' y='540' width='14' height='10'/%3E%3Crect x='100' y='480' width='14' height='10'/%3E%3Crect x='1430' y='500' width='14' height='10'/%3E%3C/g%3E%3C/svg%3E&quot;) center/cover"></div>
+                        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-obsidian via-obsidian/80 to-transparent p-6">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-xs uppercase tracking-widest text-gold">Action Area II • New Town</p>
+                                    <p class="font-serif text-xl text-champagne mt-1">Elevated Sky Decks &amp; Panoramic Views</p>
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-gold/20 border border-gold/40 text-gold text-xs font-medium">
+                                    Pre-Launch
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Lifestyle & Amenities -->
+    <section id="amenities" class="py-20 bg-emeraldDark/60 border-t border-gold/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold">Lifestyle &amp; Amenities</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-champagne mt-3">Curated for Effortless Unwinding</h2>
+                <p class="text-mutedText mt-3 text-sm sm:text-base">Step outside your front door into a private world of resort-grade leisure and wellness.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="h-44 w-full flex items-center justify-center" aria-hidden="true" style="background:radial-gradient(circle at 30% 20%,rgba(212,175,55,.28),transparent 60%),linear-gradient(150deg,#1d3430,#0b1312)"><i data-lucide="waves" class="w-16 h-16 text-gold/70"></i></div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                            <i data-lucide="waves" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-xl text-champagne mb-2">Rooftop Infinity Pool</h3>
+                        <p class="text-xs sm:text-sm text-mutedText leading-relaxed">
+                            Swim against panoramic New Town sunsets or host intimate evenings at the adjoining Sky Lounge.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="h-44 w-full flex items-center justify-center" aria-hidden="true" style="background:radial-gradient(circle at 30% 20%,rgba(212,175,55,.28),transparent 60%),linear-gradient(150deg,#1d3430,#0b1312)"><i data-lucide="crown" class="w-16 h-16 text-gold/70"></i></div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                            <i data-lucide="crown" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-xl text-champagne mb-2">35,000 Sq. Ft. Clubhouse</h3>
+                        <p class="text-xs sm:text-sm text-mutedText leading-relaxed">
+                            Executive co-working lounge, indoor heated pool, mini-theatre, luxury spa, and pro fitness studio.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="h-44 w-full flex items-center justify-center" aria-hidden="true" style="background:radial-gradient(circle at 30% 20%,rgba(212,175,55,.28),transparent 60%),linear-gradient(150deg,#1d3430,#0b1312)"><i data-lucide="trees" class="w-16 h-16 text-gold/70"></i></div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                            <i data-lucide="trees" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-xl text-champagne mb-2">Landscaped Gardens</h3>
+                        <p class="text-xs sm:text-sm text-mutedText leading-relaxed">
+                            Multi-tiered botanical walkways, Zen meditation decks, and vehicle-free podium lawns.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+                    <div class="h-44 w-full flex items-center justify-center" aria-hidden="true" style="background:radial-gradient(circle at 30% 20%,rgba(212,175,55,.28),transparent 60%),linear-gradient(150deg,#1d3430,#0b1312)"><i data-lucide="users" class="w-16 h-16 text-gold/70"></i></div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                            <i data-lucide="users" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-xl text-champagne mb-2">Curated Community</h3>
+                        <p class="text-xs sm:text-sm text-mutedText leading-relaxed">
+                            Exclusive residents’ club hosting wellness workshops, festive evenings, and peer networking.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Location Advantage -->
+    <section id="location" class="py-16 bg-obsidian border-y border-gold/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold">Prime Connectivity</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-champagne mt-2">At the Heart of New Town’s Growth Corridor</h2>
+                </div>
+                <p class="text-sm text-mutedText max-w-md">Cut your daily commute down to minutes with seamless access to Kolkata’s commercial &amp; aviation hubs.</p>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div class="p-6 rounded-2xl bg-emeraldDark border border-gold/20 text-center">
+                    <div class="font-serif text-3xl sm:text-4xl text-gold font-bold">3 Mins</div>
+                    <p class="text-sm font-medium text-champagne mt-2">New Town Metro &amp; Biswa Bangla Gate</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-emeraldDark border border-gold/20 text-center">
+                    <div class="font-serif text-3xl sm:text-4xl text-gold font-bold">5 Mins</div>
+                    <p class="text-sm font-medium text-champagne mt-2">Sector V &amp; Major IT/Business Parks</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-emeraldDark border border-gold/20 text-center">
+                    <div class="font-serif text-3xl sm:text-4xl text-gold font-bold">12 Mins</div>
+                    <p class="text-sm font-medium text-champagne mt-2">NSCBI International Airport</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-emeraldDark border border-gold/20 text-center">
+                    <div class="font-serif text-3xl sm:text-4xl text-gold font-bold">5–10 Mins</div>
+                    <p class="text-sm font-medium text-champagne mt-2">Tata Medical Center, Schools &amp; Malls</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Apartment Features & 7. Why Invest -->
+    <section id="residences" class="py-20 bg-emeraldDark/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <!-- Left: Apartment Features -->
+                <div class="lg:col-span-7">
+                    <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold">Smart Residences</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-champagne mt-2 mb-8">Where Intelligence Meets Indulgence</h2>
+
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div class="glass-card p-6 rounded-2xl">
+                            <i data-lucide="smartphone" class="w-6 h-6 text-gold mb-3"></i>
+                            <h3 class="font-serif text-lg text-champagne mb-1.5">Smart Home Automation</h3>
+                            <p class="text-xs sm:text-sm text-mutedText leading-relaxed">App &amp; voice-controlled lighting, climate, motorized curtains, and biometric main locks.</p>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl">
+                            <i data-lucide="maximize-2" class="w-6 h-6 text-gold mb-3"></i>
+                            <h3 class="font-serif text-lg text-champagne mb-1.5">Expansive Living Decks</h3>
+                            <p class="text-xs sm:text-sm text-mutedText leading-relaxed">Double-height living spaces paired with glass-railed sun decks overlooking lush greens.</p>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl">
+                            <i data-lucide="gem" class="w-6 h-6 text-gold mb-3"></i>
+                            <h3 class="font-serif text-lg text-champagne mb-1.5">Imported Marble Finishes</h3>
+                            <p class="text-xs sm:text-sm text-mutedText leading-relaxed">Italian marble flooring in living/dining suites, modular gourmet kitchens &amp; designer fittings.</p>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl">
+                            <i data-lucide="lock" class="w-6 h-6 text-gold mb-3"></i>
+                            <h3 class="font-serif text-lg text-champagne mb-1.5">Zero-Compromise Privacy</h3>
+                            <p class="text-xs sm:text-sm text-mutedText leading-relaxed">High-speed private-lobby elevators and 3-tier AI-enabled security surveillance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Why Invest in Aurelia (Clean Full-Sentence Statements as Requested) -->
+                <div id="invest" class="lg:col-span-5 flex flex-col justify-center">
+                    <div class="p-8 rounded-3xl bg-obsidian border border-gold/30 shadow-2xl">
+                        <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold">Investment Edge</span>
+                        <h2 class="font-serif text-2xl sm:text-3xl text-champagne mt-2 mb-6">Why Invest in Aurelia, New Town?</h2>
+
+                        <div class="space-y-5">
+                            <div class="flex items-start space-x-3.5 pb-5 border-b border-white/10">
+                                <div class="w-6 h-6 rounded-full bg-gold/20 text-gold flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="trending-up" class="w-3.5 h-3.5"></i>
+                                </div>
+                                <p class="text-sm text-champagne/90 leading-relaxed">
+                                    New Town remains Kolkata’s fastest-appreciating luxury real estate micro-market, driven by rapid IT expansion and upcoming metro connectivity, which supports strong long-term appreciation potential.
+                                </p>
+                            </div>
+
+                            <div class="flex items-start space-x-3.5 pb-5 border-b border-white/10">
+                                <div class="w-6 h-6 rounded-full bg-gold/20 text-gold flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="briefcase" class="w-3.5 h-3.5"></i>
+                                </div>
+                                <p class="text-sm text-champagne/90 leading-relaxed">
+                                    Consistent rental demand from C-suite executives, expats, and aviation professionals supports steady rental interest for investors.
+                                </p>
+                            </div>
+
+                            <div class="flex items-start space-x-3.5">
+                                <div class="w-6 h-6 rounded-full bg-gold/20 text-gold flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                                </div>
+                                <p class="text-sm text-champagne/90 leading-relaxed">
+                                    Buyers gain a significant early-bird launch advantage through limited inaugural pricing, flexible construction-linked payment plans, and zero floor-rise charges on select units.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Lead Capture CTA Section -->
+    <section id="enquire" class="py-20 bg-obsidian border-t border-gold/20 relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-gradient-to-br from-emeraldDark via-emeraldCard to-obsidian border border-gold/40 p-8 sm:p-12 shadow-2xl">
+                <div class="grid lg:grid-cols-12 gap-10 items-center">
+                    <!-- Left Copy -->
+                    <div class="lg:col-span-6">
+                        <span class="inline-block px-3 py-1 rounded-full bg-gold/15 border border-gold/35 text-gold text-xs uppercase tracking-widest mb-4">
+                            Phase 1 Pre-Launch Privilege
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-4xl text-champagne leading-tight mb-4">
+                            Experience Luxury Before It’s Gone.
+                        </h2>
+                        <p class="text-sm sm:text-base text-mutedText leading-relaxed mb-6">
+                            Only <strong class="text-champagne">60 exclusive residences</strong> are available in Phase 1. Register today to unlock inaugural pre-launch pricing, custom floor plans, and a chauffeured site tour.
+                        </p>
+
+                        <div class="p-4 rounded-2xl bg-obsidian/70 border border-gold/20 flex items-center space-x-4">
+                            <div class="w-11 h-11 rounded-full bg-gold/20 flex items-center justify-center text-gold shrink-0">
+                                <i data-lucide="phone-call" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-mutedText">Priority VIP Desk</p>
+                                <p class="font-serif text-lg sm:text-xl text-gold font-semibold">+91 98XXX XXXXX</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Interactive Lead Form -->
+                    <div class="lg:col-span-6">
+                        <form id="leadForm" onsubmit="handleLeadSubmit(event)" class="bg-obsidian/90 p-6 sm:p-8 rounded-2xl border border-gold/25 space-y-5">
+                            <div>
+                                <label for="fullName" class="block text-xs uppercase tracking-wider text-champagne/80 mb-2">Full Name *</label>
+                                <input type="text" id="fullName" required placeholder="e.g., Arjun Sen"
+                                       class="w-full px-4 py-3 rounded-xl bg-emeraldDark border border-gold/25 text-champagne placeholder-mutedText/50 focus:outline-none focus:border-gold text-sm">
+                            </div>
+
+                            <div>
+                                <label for="phone" class="block text-xs uppercase tracking-wider text-champagne/80 mb-2">Phone Number *</label>
+                                <input type="tel" id="phone" required placeholder="+91 98XXX XXXXX"
+                                       class="w-full px-4 py-3 rounded-xl bg-emeraldDark border border-gold/25 text-champagne placeholder-mutedText/50 focus:outline-none focus:border-gold text-sm">
+                            </div>
+
+                            <div>
+                                <span class="block text-xs uppercase tracking-wider text-champagne/80 mb-2">Preferred Configuration</span>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="config" value="3 BHK Luxury" checked class="peer sr-only">
+                                        <div class="py-3 px-4 rounded-xl border border-gold/25 bg-emeraldDark text-center text-xs sm:text-sm font-medium text-mutedText peer-checked:border-gold peer-checked:bg-gold/15 peer-checked:text-gold transition">
+                                            3 BHK Luxury
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="config" value="4 BHK Signature" class="peer sr-only">
+                                        <div class="py-3 px-4 rounded-xl border border-gold/25 bg-emeraldDark text-center text-xs sm:text-sm font-medium text-mutedText peer-checked:border-gold peer-checked:bg-gold/15 peer-checked:text-gold transition">
+                                            4 BHK Signature
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="w-full gold-btn py-4 rounded-xl font-semibold text-sm sm:text-base shadow-lg cursor-pointer">
+                                Unlock Pre-Launch Offer &amp; Book Visit
+                            </button>
+
+                            <p class="text-[11px] text-center text-mutedText">
+                                100% Privacy Guaranteed • Zero Spam • Instant E-Brochure Access
+                            </p>
+                        </form>
+
+                        <!-- Confirmation State (Hidden Initially) -->
+                        <div id="formSuccess" class="hidden bg-obsidian/95 p-8 rounded-2xl border border-gold text-center space-y-4">
+                            <div class="w-14 h-14 rounded-full bg-gold/20 text-gold flex items-center justify-center mx-auto">
+                                <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+                            </div>
+                            <h3 class="font-serif text-2xl text-champagne">VIP Access Unlocked</h3>
+                            <p id="successMsg" class="text-sm text-mutedText leading-relaxed"></p>
+                            <button onclick="resetForm()" class="text-xs uppercase tracking-widest text-gold underline pt-2">
+                                Register Another Enquiry
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 bg-obsidian border-t border-white/10 text-center text-xs text-mutedText">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="font-serif text-base text-champagne tracking-widest mb-2">AURELIA • NEW TOWN</p>
+            <p>Action Area II, New Town, Kolkata – 700156 | Concept project</p>
+            <p class="mt-2 opacity-70">© 2026 Aurelia Residences. Concept landing page. Illustrations are representational.</p>
+        </div>
+    </footer>
+
+    <!-- E-Brochure Modal -->
+    <div id="brochureModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+        <div class="bg-emeraldDark border border-gold/40 rounded-3xl max-w-md w-full p-7 relative shadow-2xl">
+            <button onclick="closeBrochureModal()" class="absolute top-4 right-4 text-mutedText hover:text-champagne p-2">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <span class="text-xs uppercase tracking-widest text-gold">Instant Download</span>
+            <h3 class="font-serif text-2xl text-champagne mt-1 mb-2">Aurelia E-Brochure &amp; Floor Plans</h3>
+            <p class="text-xs text-mutedText mb-5">Enter your details to receive the high-resolution master plan, 3 &amp; 4 BHK layouts, and pre-launch cost sheet.</p>
+            <form onsubmit="handleBrochureDownload(event)" class="space-y-4">
+                <input type="text" required placeholder="Your Full Name" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-gold/25 text-champagne text-sm focus:outline-none focus:border-gold">
+                <input type="tel" required placeholder="WhatsApp / Mobile Number" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-gold/25 text-champagne text-sm focus:outline-none focus:border-gold">
+                <button type="submit" class="w-full gold-btn py-3.5 rounded-xl font-semibold text-sm">
+                    Get Instant PDF Brochure
+                </button>
+            </form>
+            <div id="brochureStatus" class="hidden mt-4 p-3 rounded-xl bg-gold/15 border border-gold/30 text-goldLight text-xs text-center">
+                ✓ Brochure &amp; Floor Plans sent to your WhatsApp!
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Lead Form Submission Handler
+        function handleLeadSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('fullName').value.trim();
+            const config = document.querySelector('input[name="config"]:checked').value;
+
+            document.getElementById('leadForm').classList.add('hidden');
+            const successBox = document.getElementById('formSuccess');
+            const successMsg = document.getElementById('successMsg');
+
+            successMsg.innerHTML = `Thank you, <strong class="text-champagne">${name}</strong>. Our Relationship Manager will contact you shortly with pre-launch pricing for the <strong class="text-gold">${config}</strong> residence and arrange your private chauffeur tour.`;
+            successBox.classList.remove('hidden');
+        }
+
+        function resetForm() {
+            document.getElementById('leadForm').reset();
+            document.getElementById('formSuccess').classList.add('hidden');
+            document.getElementById('leadForm').classList.remove('hidden');
+        }
+
+        // E-Brochure Modal Controls
+        function openBrochureModal() {
+            const modal = document.getElementById('brochureModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeBrochureModal() {
+            const modal = document.getElementById('brochureModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.getElementById('brochureStatus').classList.add('hidden');
+        }
+
+        function handleBrochureDownload(e) {
+            e.preventDefault();
+            document.getElementById('brochureStatus').classList.remove('hidden');
+            setTimeout(() => {
+                closeBrochureModal();
+            }, 2200);
+        }
+    </script>
+</body>
+</html>
